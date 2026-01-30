@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "spfx-hub-rollup-client-side-solution",
+    "id": "84f6b29b-a7fa-4a75-b0ad-12e129e70f68",
+    "version": "1.0.3.2",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": false,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "Microsoft",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.14.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "spfx-hub-rollup description"
+      },
+      "longDescription": {
+        "default": "spfx-hub-rollup description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "spfx-hub-rollup Feature",
+        "description": "The feature that activates elements of the spfx-hub-rollup solution.",
+        "id": "4c5a82c2-e62c-43d6-964c-eed12cdb9d67",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/spfx-hub-rollup.sppkg"
+  }
+}

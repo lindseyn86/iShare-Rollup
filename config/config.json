@@ -1,0 +1,27 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "spfx-hub-rollup-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/spfxHubRollup/spfxHubRollupWebPart.js",
+          "manifest": "./src/webparts/spfxHubRollup/spfxHubRollupWebPart.manifest.json"
+        }
+      ]
+    },
+    "spfx-hub-header-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/spfxHubHeader/spfxHubHeaderWebPart.js",
+          "manifest": "./src/webparts/spfxHubHeader/spfxHubHeaderWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "PropertyControlStrings": "node_modules/@pnp/spfx-property-controls/lib/loc/{locale}.js",
+    "spfxHubHeaderWebPartStrings": "lib/webparts/spfxHubHeader/loc/{locale}.js"
+  }
+}

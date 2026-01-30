@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "nodeVersion": "16.18.1",
+    "plusBeta": false,
+    "isCreatingSolution": false,
+    "version": "1.21.1",
+    "libraryName": "spfx-hub-rollup",
+    "libraryId": "84f6b29b-a7fa-4a75-b0ad-12e129e70f68",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "spfx-hub-rollup",
+    "solutionShortDescription": "spfx-hub-rollup description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart",
+    "sdkVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.24.0"
+    }
+  }
+}
